@@ -1,0 +1,28 @@
+/* Pesquemos · variables de marca */
+:root {
+  --color-azul-abismo: #062532;
+  --color-verde-campo: #064D3C;
+  --color-verde-cultivo: #7FA480;
+  --color-azul-montana: #3E6B80;
+  --color-tierra-cobriza: #7A3A1E;
+  --color-crema-arena: #F6EDDA;
+
+  --marca-fondo: #F6EDDA;
+  --marca-texto: #062532;
+  --marca-primario: #064D3C;
+  --marca-acento: #7FA480;
+
+  --primario-50: #E6EDEC;
+  --primario-100: #C8D8D4;
+  --primario-200: #96B4AD;
+  --primario-300: #56867A;
+  --primario-400: #2E695B;
+  --primario-500: #064D3C;
+  --primario-600: #04372B;
+  --primario-700: #03251D;
+  --primario-800: #021611;
+  --primario-900: #010907;
+
+  --font-logo: "DM Serif Display", Georgia, serif;
+  --font-main: "Manrope", system-ui, sans-serif;
+}

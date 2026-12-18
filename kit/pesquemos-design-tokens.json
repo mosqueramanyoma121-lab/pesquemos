@@ -1,0 +1,32 @@
+{
+  "color": {
+    "azul-abismo": { "$value": "#062532", "$type": "color" },
+    "verde-campo": { "$value": "#064D3C", "$type": "color" },
+    "verde-cultivo": { "$value": "#7FA480", "$type": "color" },
+    "azul-montana": { "$value": "#3E6B80", "$type": "color" },
+    "tierra-cobriza": { "$value": "#7A3A1E", "$type": "color" },
+    "crema-arena": { "$value": "#F6EDDA", "$type": "color" }
+  },
+  "marca": {
+    "fondo": { "$value": "#F6EDDA", "$type": "color" },
+    "texto": { "$value": "#062532", "$type": "color" },
+    "primario": { "$value": "#064D3C", "$type": "color" },
+    "acento": { "$value": "#7FA480", "$type": "color" }
+  },
+  "primario": {
+    "50": { "$value": "#E6EDEC", "$type": "color" },
+    "100": { "$value": "#C8D8D4", "$type": "color" },
+    "200": { "$value": "#96B4AD", "$type": "color" },
+    "300": { "$value": "#56867A", "$type": "color" },
+    "400": { "$value": "#2E695B", "$type": "color" },
+    "500": { "$value": "#064D3C", "$type": "color" },
+    "600": { "$value": "#04372B", "$type": "color" },
+    "700": { "$value": "#03251D", "$type": "color" },
+    "800": { "$value": "#021611", "$type": "color" },
+    "900": { "$value": "#010907", "$type": "color" }
+  },
+  "font": {
+    "logo": { "$value": "DM Serif Display, Georgia, serif", "$type": "fontFamily" },
+    "main": { "$value": "Manrope, system-ui, sans-serif", "$type": "fontFamily" }
+  }
+}
